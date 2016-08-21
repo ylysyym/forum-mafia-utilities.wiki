@@ -52,12 +52,11 @@ You can edit player names by clicking their name and entering the updated name i
 
 
 
-# Roadmap
+# Roadmap / To-do
 
 ## Bugfixes
 
 - Be able to mark players as dead on nights and days instead of just nights only
-
 
 ## Base features
 
@@ -72,7 +71,9 @@ You can edit player names by clicking their name and entering the updated name i
 ## Extended features
 
 - Notify user of updates at regular intervals
+- Automatically detect deaths
 - Customise colour scheme
 - Improve user interface design
 - Sort/rearrange player list
-- Take notes about players
+- Save notes about players
+- Support for other browsers
