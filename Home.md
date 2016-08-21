@@ -25,6 +25,33 @@ FMU detects players by comparing strings against the player list that you provid
 
 # Fields
 
+## Pages
+
+A list of all pages in the thread is shown at the top. They are coloured based on whether the script has data for that page or not. A deep pink signifies a full set of data, a light pink signifies a partial set of data (meaning that there may have been new posts since you last collected data there), and a light grey signifies no data. Visiting a page will automatically gather data; you'll want data for every page to have as accurate a voting tally as possible. Do note that no data will be collected unless you have registered a GM name.
+
+## GM names
+
+In order to collect game data (which is needed for vote tallies), you'll need to enter a GM name. If you visit the first page of a thread, this will be automatically entered for you. Otherwise, click the `+` button next to GM names to enter a GM name manually. You can add multiple GMs if necessary. In order to remove a GM, click on their name.
+
+## Player names
+
+In order to have accurate voting tallies, you need to enter the names of all players in the game. Player names are theoretically case sensitive, but the script should correct the names for you when it can.
+
+You can enter player names individually via the `+` button or all at once via the `Paste...` button. Don't worry about extraneous whitespace or numbering as the script should automatically strip those for you. If you make a mistake, you can use the `Reset` button to delete all entered players as well as any data associated with them.
+
+### Player status
+
+Players have "statuses" associated with them - basically, whether they are alive or dead, and if dead, when they died. Knowing this lets the script automatically remove dead players from vote tallies. To set a status for a player, click the box to the right of their name. You will be prompted for the new status, which should be blank (alive) or a number (the night of their death). The script is currently unable to recognise deaths that happen during the day.
+
+### Aliases
+
+You can set as many aliases for players by clicking `+Alias` next to a player's name. There is no limit to how many aliases you can set, and you can remove aliases by clicking the name of the alias. This is intended to be used when a player subs in for another player, so that the script knows to treat them as the same player. You can also use this to set nicknames for players, until a proper nickname functionality is implemented.
+
+### Removing or editing players
+
+You can edit player names by clicking their name and entering the updated name in the prompt that pops up. Players can also be removed by clicking the `-` button to the right of their name. To remove all players, click the `Reset` button near the top of the player list.
+
+
 
 
 # Planned features
