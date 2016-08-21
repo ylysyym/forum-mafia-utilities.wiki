@@ -5,7 +5,7 @@ For information about this project, please see the readme.
 # Usage guide
 
 After installing the script, go to any game thread and scroll down to below the Quick Reply section.
-You should find a button labeled `Turn on Forum Mafia Utilities for this thread`.
+You should find a button labeled `Start game`.
 
 Clicking this button will initialise the script and bring up the main interface.
 
