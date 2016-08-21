@@ -52,18 +52,27 @@ You can edit player names by clicking their name and entering the updated name i
 
 
 
-# Planned features
+# Roadmap
+
+## Bugfixes
 
 - Be able to mark players as dead on nights and days instead of just nights only
+
+
+## Base features
+
 - Script-wide settings and data management options
-- More customisation options for tallies as well as bbcode/voting log representations of tallies
+- Set global nicknames for players
 - Specify starting and ending points for days by time instead of just by post number
 - Automatically detect night posts/day start and end
-- Set global nicknames for players
-- Improve user interface design
-- Customise colour scheme
-- Add tooltips and possibly a tutorial
-- Notify user of updates at regular intervals
+- More customisation options for tallies as well as bbcode/voting log representations of tallies
 - Customise unvote/vote keywords for tallies
+- Add tooltips and possibly a tutorial
+
+## Extended features
+
+- Notify user of updates at regular intervals
+- Customise colour scheme
+- Improve user interface design
 - Sort/rearrange player list
 - Take notes about players
