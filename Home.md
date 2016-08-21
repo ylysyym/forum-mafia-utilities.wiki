@@ -1,17 +1,21 @@
 # Usage guide
 
+## Getting started
+
 After installing the script, go to any game thread and scroll to the bottom of the page, right below the Quick Reply section.
 You should find the main interface for the script there, including a button labeled `Start game`. Click that button to activate the script for that thread only.
 
-The first thing you should do is to fill out some basic information so that the script can do useful things. Click on the button labeled `Show game configuration`, which will bring up some game-specific options. You need to enter the GM name (as many as you want) as well as a list of all players in the game. You can add players one by one via the `+` button, or you can paste in a list using the `Paste...` button. Clicking `Reset` will reset the player list, in case you screw up. Oh, and night time does nothing yet.
-
 ## Vote tallies
 
-The most basic requirement for getting tallies is the GM name - you must enter a GM name before doing anything else. Also, if you visit the first page of a thread while the script is enabled, the GM name should be automatically filled out. Once you have entered the GM name, you can begin collecting data for tallies. In order to have an accurate tally, you need to visit every page at least once while the script is enabled. There is a menu near the top of the interface showing you a list of all the pages. Pages that you have fully gathered data from will be coloured pink while pages that you do not have data for will be grey; pages that you have partial data for (meaning that there might have been new posts since you last visited that page) will be a light pink.
+The most basic requirement for getting tallies is the name of the GM. To input the GM, click `Show game configuration` to open up some game-specific options. Alternatively, if you visit the first page of a thread, the GM name should be automatically filled out.
 
-You may have noticed the day tab, which lets you access multiple tallies more easily. Use the `+` and `-` buttons on the sides to adjust the number of days that there have been. Now for each day, you should specify the start and end. Currently you can only do this via post numbers, by clicking the `Post #?` button.
+Once the script has a GM name, it will begin collecting data for tallies. The script wants data from each page so that it can create an accurate vote tally. There is a menu near the top of the interface, showing you a list of all pages in the thread. Pages are colour coded by whether the script has data for it or not - deep pink represents full data, while grey represents no data. Light pink represents partial data (meaning that there may have been new posts since the script last saw that page). 
 
-After you have done this, you should now be able to click `Update tally` and see a tally.
+You should also enter the names of all players in the game. You can add players one by one via the `+` button, or you can paste in a list using the `Paste...` button. Clicking `Reset` will reset the player list, in case you screw up.
+
+You may have noticed the day bar, which lets you access multiple tallies more easily. Use the `+` and `-` buttons on the sides to adjust the number of days in the game. Now for each day, you should specify the starting and ending point. Currently you can only do this via post numbers, by clicking the `Post #?` button.
+
+After you have done this, you should now be able to click `Update tally` and see the tally for your current selected day/range.
 
 ## Player detection
 
