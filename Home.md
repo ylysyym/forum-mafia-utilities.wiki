@@ -7,19 +7,19 @@ You should find the main interface for the script there, including a button labe
 
 ## Vote tallies
 
-The most basic requirement for getting tallies is the name of the GM. To input the GM, click `Show game configuration` to open up some game-specific options. Alternatively, if you visit the first page of a thread, the GM name should be automatically filled out.
+The most basic requirement for getting tallies is the name of the GM. To input the GM, click `Show game configuration` to open up some game-specific options and click `+` by GM names to be prompted for the GM name. Alternatively, if you visit the first page of a thread, the GM name should be automatically filled out as the thread starter.
 
-Once the script has a GM name, it will begin collecting data for tallies. The script wants data from each page so that it can create an accurate vote tally. There is a menu near the top of the interface, showing you a list of all pages in the thread. Pages are colour coded by whether the script has data for it or not - deep pink represents full data, while grey represents no data. Light pink represents partial data (meaning that there may have been new posts since the script last saw that page). 
+Once the script has a GM name, it can begin collecting data for tallies. The script wants data from each page so that it can create an accurate vote tally. There is a menu near the top of the interface, showing you a list of all pages in the thread. Pages are colour-coded by whether the script has data for that page or not: deep pink represents full data, while grey represents no data. Light pink represents partial data (meaning that there may have been new posts since the script last saw that page). 
 
 You should also enter the names of all players in the game. You can add players one by one via the `+` button, or you can paste in a list using the `Paste...` button. Clicking `Reset` will reset the player list, in case you screw up.
 
-You may have noticed the day bar, which lets you access multiple tallies more easily. Use the `+` and `-` buttons on the sides to adjust the number of days in the game. Now for each day, you should specify the starting and ending point. Currently you can only do this via post numbers, by clicking the `Post #?` button.
+Below the page menu is the day menu, which lets you edit and switch between the days in the game. Use the `+` and `-` buttons on the sides to adjust the number of days in the game. For each day, you should specify the starting and ending point of that day. Currently you can only do this via post numbers, by clicking the `Post #?` button.
 
-After you have done this, you should now be able to click `Update tally` and see the tally for your current selected day/range.
+After you have done this, you should now be able to click `Update tally` to generate a vote tally for your current selected day. You can also generate tallies in BBcode for posting to the forums or a log of all detected votes. Vote tallies are saved locally so that you can seamlessly switch between tallies for different days.
 
 ## Player detection
 
-FMU detects players by comparing strings against the player list that you provide (which is case sensitive) and finding the most similar name. As of right now, the only way to add nicknames for players is via the alias functionality. To use that, click the `+Alias` next to a player's name to add another name for them. This can also be used for (it's supposed to be used this way, actually) adding subs and recognising them as the same player.
+Forum Mafia Utilities detects players by comparing strings against the list of players that you provide (which is case sensitive) and finding the most similar name. As of right now, the only way to add nicknames for players is via the alias functionality. To use that, click the `+Alias` next to a player's name to add another name for them. This can also be used for (it's supposed to be used this way, actually) adding subs and have the script recognise them as the same player.
 
 # Fields
 
