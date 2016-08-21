@@ -1,15 +1,9 @@
-Welcome to the forum-mafia-utilities wiki!
-
-For information about this project, please see the readme.
-
 # Usage guide
 
-After installing the script, go to any game thread and scroll down to below the Quick Reply section.
-You should find a button labeled `Start game`.
+After installing the script, go to any game thread and scroll to the bottom of the page, right below the Quick Reply section.
+You should find the main interface for the script there, including a button labeled `Start game`. Click that button to activate the script for that thread only.
 
-Clicking this button will initialise the script and bring up the main interface.
-
-The first thing you should do is to fill out some basic information so that the script can function. Click on the button labeled "Show game configuration", which will open up the options for configuring a game. For now, you'll want to enter the GM name (as many as you want) and enter the list of players. You can add players one by one via the `+` button, or you can paste in a list using the `Paste...` button. Clicking `Reset` will reset the player list, in case you screw up. Oh, and night time does nothing yet.
+The first thing you should do is to fill out some basic information so that the script can do useful things. Click on the button labeled `Show game configuration`, which will bring up some game-specific options. You need to enter the GM name (as many as you want) as well as a list of all players in the game. You can add players one by one via the `+` button, or you can paste in a list using the `Paste...` button. Clicking `Reset` will reset the player list, in case you screw up. Oh, and night time does nothing yet.
 
 ## Vote tallies
 
