@@ -32,3 +32,6 @@ FMU detects players by comparing strings against the player list that you provid
 - Improve user interface design
 - Customise colour scheme
 - Add tooltips and possibly a tutorial
+- Notify user of updates at regular intervals
+- Customise unvoting/voting keywords for tallies
+- Take notes about players
