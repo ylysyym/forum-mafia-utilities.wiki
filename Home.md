@@ -23,15 +23,22 @@ After you have done this, you should now be able to click `Update tally` and see
 
 FMU detects players by comparing strings against the player list that you provide (which is case sensitive) and finding the most similar name. As of right now, the only way to add nicknames for players is via the alias functionality. To use that, click the `+Alias` next to a player's name to add another name for them. This can also be used for (it's supposed to be used this way, actually) adding subs and recognising them as the same player.
 
+# Fields
+
+
+
 # Planned features
 
+- Be able to mark players as dead on nights and days instead of just nights only
 - Script-wide settings and data management options
 - More customisation options for tallies as well as bbcode/voting log representations of tallies
-- Specify boundaries for day by time instead of just by post number
-- Automatically detect night posts/day boundaries
+- Specify starting and ending points for days by time instead of just by post number
+- Automatically detect night posts/day start and end
+- Set global nicknames for players
 - Improve user interface design
 - Customise colour scheme
 - Add tooltips and possibly a tutorial
 - Notify user of updates at regular intervals
-- Customise unvoting/voting keywords for tallies
+- Customise unvote/vote keywords for tallies
+- Sort/rearrange player list
 - Take notes about players
