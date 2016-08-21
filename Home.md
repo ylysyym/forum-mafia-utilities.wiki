@@ -60,12 +60,13 @@ You can edit player names by clicking their name and entering the updated name i
 
 ## Base features
 
+- Support resurrection
+- Specify starting and ending points for days by time instead of just by post number
+- More customisation options for tallies as well as bbcode/voting log representations of tallies
+- Automatically detect night posts/day start and end
+- Customise unvote/vote keywords for tallies
 - Script-wide settings and data management options
 - Set global nicknames for players
-- Specify starting and ending points for days by time instead of just by post number
-- Automatically detect night posts/day start and end
-- More customisation options for tallies as well as bbcode/voting log representations of tallies
-- Customise unvote/vote keywords for tallies
 - Add tooltips and possibly a tutorial
 
 ## Extended features
