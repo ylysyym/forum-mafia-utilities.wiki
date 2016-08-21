@@ -18,3 +18,17 @@ The most basic requirement for getting tallies is the GM name - you must enter a
 You may have noticed the day tab, which lets you access multiple tallies more easily. Use the `+` and `-` buttons on the sides to adjust the number of days that there have been. Now for each day, you should specify the start and end. Currently you can only do this via post numbers, by clicking the `Post #?` button.
 
 After you have done this, you should now be able to click `Update tally` and see a tally.
+
+## Player detection
+
+FMU detects players by comparing strings against the player list that you provide (which is case sensitive) and finding the most similar name. As of right now, the only way to add nicknames for players is via the alias functionality. To use that, click the `+Alias` next to a player's name to add another name for them. This can also be used for (it's supposed to be used this way, actually) adding subs and recognising them as the same player.
+
+# Planned features
+
+- Script-wide settings and data management options
+- More customisation options for tallies as well as bbcode/voting log representations of tallies
+- Specify boundaries for day by time instead of just by post number
+- Automatically detect night posts/day boundaries
+- Improve user interface design
+- Customise colour scheme
+- Add tooltips and possibly a tutorial
