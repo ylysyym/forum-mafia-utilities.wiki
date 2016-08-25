@@ -13,7 +13,7 @@ Once the script has a GM name, it can begin collecting data for tallies. The scr
 
 You should also enter the names of all players in the game. You can add players one by one via the `+` button, or you can paste in a list using the `Paste...` button. Clicking `Reset` will reset the player list, in case you screw up.
 
-Below the page menu is the day menu, which lets you edit and switch between the days in the game. Use the `+` and `-` buttons on the sides to adjust the number of days in the game. For each day, you should specify the starting and ending point of that day. Currently you can only do this via post numbers, by clicking the `Post #?` button.
+Below the page menu is the day menu, which lets you edit and switch between the days in the game. Use the `+` and `-` buttons on the sides to adjust the number of days in the game. For each day, you should specify the starting and ending point of that day, either with post numbers or by a specific date.
 
 After you have done this, you should now be able to click `Update tally` to generate a vote tally for your current selected day. You can also generate tallies in BBcode for posting to the forums or a log of all detected votes. Vote tallies are saved locally so that you can seamlessly switch between tallies for different days.
 
@@ -39,7 +39,9 @@ You can enter player names individually via the `+` button or all at once via th
 
 ### Player status
 
-Players have "statuses" associated with them - basically, whether they are alive or dead, and if dead, when they died. Knowing this lets the script automatically remove dead players from vote tallies. To set a status for a player, click the box to the right of their name. You will be prompted for the new status, which should be blank (alive) or a number (the night of their death). The script is currently unable to recognise deaths that happen during the day.
+Players have "statuses" associated with them - basically, whether they are alive or dead, and if dead, when they died. Knowing this lets the script automatically remove dead players from vote tallies. To set a player as alive or dead, click the box to the right of their name to toggle between the two. If a player is set as dead, you will get additional options to set the time of their death. Clicking "day"/"night" lets you toggle between whether they died during the day or at night and clicking the number will let you set the specific day/night.
+
+Players who are lynched are traditionally considered to have died during the day, but you should mark them as dying during the night.
 
 ### Aliases
 
@@ -56,13 +58,12 @@ You can edit player names by clicking their name and entering the updated name i
 
 ## Bugfixes
 
-- Be able to mark players as dead on nights and days instead of just nights only
+- Mark dead players as unrecognised and invalidate votes for them
 
 ## Base features
 
 - Support resurrection
-- Specify starting and ending points for days by time instead of just by post number
-- More customisation options for tallies as well as bbcode/voting log representations of tallies
+- More customisation options for tallies
 - Automatically detect night posts/day start and end
 - Customise unvote/vote keywords for tallies
 - Script-wide settings and data management options
