@@ -87,26 +87,32 @@ You can edit player names by clicking their name and entering the updated name i
 
 # Roadmap / To-do
 
-## Bugfixes
+## v0.4.0
 
+- Custom unvote and vote keywords for tallies
+- Custom night lengths
 - Mark dead players as unrecognised and invalidate votes for them
 
-## Base features
+## v1.0.0
 
-- Support resurrection
-- More customisation options for tallies
-- Automatically detect night posts/day start and end
-- Customise unvote/vote keywords for tallies
-- Script-wide settings and data management options
-- Set global nicknames for players
+- Show all GM posts in one place
+- Save copy of rules for easy access
+- Global nickname system for players
+- Rearrange and sort player list
+- Advanced customisation of bbcode tallies and vote logs
+- Show player vote history
+
+## Beyond
+
+- Links to player profiles
+- Support for resurrection
+- Automatically detect night posts and day start/end
+- Automatically detect players
+- Automatically detect nightfall time
 - Add tooltips and possibly a tutorial
-
-## Extended features
-
 - Notify user of updates at regular intervals
 - Automatically detect deaths
 - Customise colour scheme
 - Improve user interface design
-- Sort/rearrange player list
 - Save notes about players
 - Support for other browsers
