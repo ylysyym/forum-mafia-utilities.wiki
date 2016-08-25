@@ -1,17 +1,22 @@
 # Usage guide
 
+[Getting Started](#getting-started)
+
+<a name="getting-started" />
 ## Getting started
 
-After installing the script, go to any game thread and scroll to the bottom of the page, right below the Quick Reply section.
-You should find the main interface for the script there, including a button labeled `Start game`. Click that button to activate the script for that thread only.
+After installing the script, go to any game thread on the Forums of Loathing and scroll to the bottom of the page. You should find the main interface for the script there, right under the Quick Reply section.
+To use the script for a particular thread, click the `Start game` button. You can disable the script by clicking `Delete game` at any time.
+
+## Game set-up
+
+To use the main features of the script, you need to enter some basic information about the game so that the script can function. To enter these, click the `Show game configuration` button to open up some game-specific options. You can click the `+` by GM names to enter a GM name. Alternatively, you can visit the first page of the thread to have the GM name automatically entered.
+
+You should also enter the names of all players in the game. You can add players one by one via the `+` button, or you can paste in a list using the `Paste...` button. Clicking `Reset` will reset the player list, in case you screw up.
 
 ## Vote tallies
 
-The most basic requirement for getting tallies is the name of the GM. To input the GM, click `Show game configuration` to open up some game-specific options and click `+` by GM names to be prompted for the GM name. Alternatively, if you visit the first page of a thread, the GM name should be automatically filled out as the thread starter.
-
-Once the script has a GM name, it can begin collecting data for tallies. The script wants data from each page so that it can create an accurate vote tally. There is a menu near the top of the interface, showing you a list of all pages in the thread. Pages are colour-coded by whether the script has data for that page or not: deep pink represents full data, while grey represents no data. Light pink represents partial data (meaning that there may have been new posts since the script last saw that page). 
-
-You should also enter the names of all players in the game. You can add players one by one via the `+` button, or you can paste in a list using the `Paste...` button. Clicking `Reset` will reset the player list, in case you screw up.
+The most basic requirement for getting tallies is the name of the GM. Once the script has a GM name, it can begin collecting data for tallies. The script wants data from each page so that it can create an accurate vote tally. There is a menu near the top of the interface, showing you a list of all pages in the thread. Pages are colour-coded by whether the script has data for that page or not: deep pink represents full data, while grey represents no data. Light pink represents partial data (meaning that there may have been new posts since the script last saw that page).
 
 Below the page menu is the day menu, which lets you edit and switch between the days in the game. Use the `+` and `-` buttons on the sides to adjust the number of days in the game. For each day, you should specify the starting and ending point of that day, either with post numbers or by a specific date.
 
