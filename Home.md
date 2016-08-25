@@ -1,6 +1,10 @@
 # Usage guide
 
-[Getting Started](#getting-started)
+1. [Getting started](#getting-started)
+2. [Game set-up](#game-set-up)
+3. [Data collection](#data-collection)
+4. [Days](#days)
+5. [Vote tallies](#vote-tallies)
 
 <a name="getting-started" />
 ## Getting started
@@ -8,19 +12,41 @@
 After installing the script, go to any game thread on the Forums of Loathing and scroll to the bottom of the page. You should find the main interface for the script there, right under the Quick Reply section.
 To use the script for a particular thread, click the `Start game` button. You can disable the script by clicking `Delete game` at any time.
 
+<a name="game-set-up" />
 ## Game set-up
 
 To use the main features of the script, you need to enter some basic information about the game so that the script can function. To enter these, click the `Show game configuration` button to open up some game-specific options. You can click the `+` by GM names to enter a GM name. Alternatively, you can visit the first page of the thread to have the GM name automatically entered.
 
 You should also enter the names of all players in the game. You can add players one by one via the `+` button, or you can paste in a list using the `Paste...` button. Clicking `Reset` will reset the player list, in case you screw up.
 
+<a name="data-collection" />
+## Data collection
+
+Important features of this script, namely vote tallies, require game data to work correctly. Once you have a GM name set, the script automatically collects data from each page it sees and saves it locally. You can see how much data the script has collected by the Page bar near the top of the interface. Each page is colour-coded by whether the script has data for that page or not: deep pink represents complete data, grey represents no data, and light pink represents partial data (meaning that there may have been new posts since the script last saw that page).
+
+<a name="days" />
+## Days
+
+Right below the page bar is the day bar, which lets you edit and switch between the days in the game. Use the `+` and `-` buttons on the sides to adjust the number of days in the game.
+
+Each day has 2 boundary points: a start and an end. You can specify these either using post numbers or with a specific timestamp.
+
+<a name="vote-tallies" />
 ## Vote tallies
 
-The most basic requirement for getting tallies is the name of the GM. Once the script has a GM name, it can begin collecting data for tallies. The script wants data from each page so that it can create an accurate vote tally. There is a menu near the top of the interface, showing you a list of all pages in the thread. Pages are colour-coded by whether the script has data for that page or not: deep pink represents full data, while grey represents no data. Light pink represents partial data (meaning that there may have been new posts since the script last saw that page).
+If you have completed the basic game set-up and collected some game data, you can generate a voting tally by clicking the `Update tally` button. The generated tally will only be for the selected day and will be based on the boundary points that you specified. The tally will also be saved locally, so you can switch between days to quickly see different tallies.
 
-Below the page menu is the day menu, which lets you edit and switch between the days in the game. Use the `+` and `-` buttons on the sides to adjust the number of days in the game. For each day, you should specify the starting and ending point of that day, either with post numbers or by a specific date.
+### BBcode tally
 
-After you have done this, you should now be able to click `Update tally` to generate a vote tally for your current selected day. You can also generate tallies in BBcode for posting to the forums or a log of all detected votes. Vote tallies are saved locally so that you can seamlessly switch between tallies for different days.
+After generating a voting tally, you can also get a BBcode representation of it by clicking the `Copy BBcode` button. This can be customised further in the script settings to show post numbers.
+
+### Voting log
+
+You can also generate a log of all detected votes for manually tallying purposes by clicking `Copy vote log`.
+
+### Pop out display
+
+You can choose to "pop out" the tally and have it follow your position on the page. This can be undone by clicking the `Close` button.
 
 ## Player detection
 
