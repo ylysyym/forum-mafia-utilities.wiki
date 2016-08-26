@@ -52,6 +52,12 @@ You can choose to "pop out" the tally and have it follow your position on the pa
 
 Forum Mafia Utilities detects players by comparing strings against the list of players that you provide (which is case sensitive) and finding the most similar name. As of right now, the only way to add nicknames for players is via the alias functionality. To use that, click the `+Alias` next to a player's name to add another name for them. This can also be used for (it's supposed to be used this way, actually) adding subs and have the script recognise them as the same player.
 
+## Player status
+
+Players have "statuses" associated with them - basically, whether they are alive or dead, and if dead, when they died. Knowing this lets the script automatically remove dead players from vote tallies. To set a player as alive or dead, click the box to the right of their name to toggle between the two. If a player is set as dead, you will get additional options to set the time of their death. Clicking "day"/"night" lets you toggle between whether they died during the day or at night and clicking the number will let you set the specific day/night.
+
+Players who are lynched are traditionally considered to have died during the day, but you should mark them as dying during the night.
+
 # Fields
 
 ## Pages
@@ -68,12 +74,6 @@ In order to have accurate voting tallies, you need to enter the names of all pla
 
 You can enter player names individually via the `+` button or all at once via the `Paste...` button. Don't worry about extraneous whitespace or numbering as the script should automatically strip those for you. If you make a mistake, you can use the `Reset` button to delete all entered players as well as any data associated with them.
 
-### Player status
-
-Players have "statuses" associated with them - basically, whether they are alive or dead, and if dead, when they died. Knowing this lets the script automatically remove dead players from vote tallies. To set a player as alive or dead, click the box to the right of their name to toggle between the two. If a player is set as dead, you will get additional options to set the time of their death. Clicking "day"/"night" lets you toggle between whether they died during the day or at night and clicking the number will let you set the specific day/night.
-
-Players who are lynched are traditionally considered to have died during the day, but you should mark them as dying during the night.
-
 ### Aliases
 
 You can set as many aliases for players by clicking `+Alias` next to a player's name. There is no limit to how many aliases you can set, and you can remove aliases by clicking the name of the alias. This is intended to be used when a player subs in for another player, so that the script knows to treat them as the same player. You can also use this to set nicknames for players, until a proper nickname functionality is implemented.
@@ -87,20 +87,21 @@ You can edit player names by clicking their name and entering the updated name i
 
 # Roadmap / To-do
 
-## v0.4.0
+## v0.5.0
 
-- Custom unvote and vote keywords for tallies
-- Custom night lengths
-- Mark dead players as unrecognised and invalidate votes for them
+- Distinguish votes for dead players
+- Show effective range for generated BBcode tallies
+- Show all GM posts in one place
+- Save copy of rules for easy access
 
 ## v1.0.0
 
-- Show all GM posts in one place
-- Save copy of rules for easy access
 - Global nickname system for players
 - Rearrange and sort player list
 - Advanced customisation of bbcode tallies and vote logs
 - Show player vote history
+- Support for player affiliations and coloured tallies
+- Copy all tallies at once
 
 ## Beyond
 
@@ -116,3 +117,5 @@ You can edit player names by clicking their name and entering the updated name i
 - Improve user interface design
 - Save notes about players
 - Support for other browsers
+- Support for colosseums
+- Support for day 0
