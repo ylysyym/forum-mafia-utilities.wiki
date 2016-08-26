@@ -89,6 +89,7 @@ You can edit player names by clicking their name and entering the updated name i
 
 ## v0.5.0
 
+- Add support for subs
 - Distinguish votes for dead players
 - Show effective range for generated BBcode tallies
 - Show all GM posts in one place
