@@ -103,6 +103,7 @@ You can edit player names by clicking their name and entering the updated name i
 - Show player vote history
 - Support for player affiliations and coloured tallies
 - Copy all tallies at once
+- Show events in vote log (when people take the lead)
 
 ## Beyond
 
