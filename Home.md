@@ -92,8 +92,14 @@ You can edit player names by clicking their name and entering the updated name i
 - Add support for subs
 - Distinguish votes for dead players
 - Show effective range for generated BBcode tallies
+- Classify players into groups
+- Generate coloured BBCode tallies
+
+## v0.6.0
+
 - Show all GM posts in one place
-- Save copy of rules for easy access
+- Save copy of rules for easy access 
+- Better player display
 
 ## v1.0.0
 
@@ -101,7 +107,6 @@ You can edit player names by clicking their name and entering the updated name i
 - Rearrange and sort player list
 - Advanced customisation of bbcode tallies and vote logs
 - Show player vote history
-- Support for player affiliations and coloured tallies
 - Copy all tallies at once
 - Show events in vote log (when people take the lead)
 
