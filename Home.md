@@ -87,33 +87,31 @@ You can edit player names by clicking their name and entering the updated name i
 
 # Roadmap / To-do
 
-## v0.5.0
-
-- Add support for subs
-- Distinguish votes for dead players
-- Show effective range for generated BBcode tallies
-- Classify players into groups
-- Generate coloured BBCode tallies
-
 ## v0.6.0
 
 - Show all GM posts in one place
 - Save copy of rules for easy access 
 - Better player display
 
+## v0.7.0
+
+- Track unvotes in vote tallies
+- Global nickname system for players
+- Filter player list
+- Copy all tallies together
+
 ## v1.0.0
 
-- Global nickname system for players
 - Rearrange and sort player list
-- Advanced customisation of bbcode tallies and vote logs
 - Show player vote history
-- Copy all tallies at once
-- Show events in vote log (when people take the lead)
+- Advanced customisation of bbcode tallies and vote logs
+- Show events in vote log (e.g. when someone takes the lead in voting)
 
 ## Beyond
 
 - Links to player profiles
 - Support for resurrection
+- Better support for subs
 - Automatically detect night posts and day start/end
 - Automatically detect players
 - Automatically detect nightfall time
