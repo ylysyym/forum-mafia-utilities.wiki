@@ -106,6 +106,7 @@ You can edit player names by clicking their name and entering the updated name i
 - Show player vote history
 - Advanced customisation of bbcode tallies and vote logs
 - Show events in vote log (e.g. when someone takes the lead in voting)
+- Show raw post when hovering over name
 
 ## Beyond
 
